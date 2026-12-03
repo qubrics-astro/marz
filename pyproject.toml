@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qubrics-marz"
+version = "1.0.0"
+description = "The QUBRICS fork of Marz (redshift range up to z = 6.5), with a local server: qubrics-marz"
+readme = "QUBRICS.md"
+requires-python = ">=3.9"
+license = { text = "Modified MIT (see qubrics_marz/app/README_UPSTREAM.md)" }
+authors = [{ name = "Samuel Hinton (Marz)" }, { name = "QUBRICS collaboration (fork)" }]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/qubrics-astro/marz"
+Upstream = "https://github.com/Samreay/Marz"
+
+[project.scripts]
+qubrics-marz = "qubrics_marz:main"
+
+# The web app stays at the top of the repository, where GitHub Pages serves
+# it; the build copies the files it needs into the Python package.
+[tool.hatch.build.targets.sdist]
+include = [
+  "qubrics_marz/*.py", "index.html", "css", "fonts", "images", "js", "lib",
+  "templates", "README.md", "QUBRICS.md", "pyproject.toml",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["qubrics_marz"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"index.html" = "qubrics_marz/app/index.html"
+"css" = "qubrics_marz/app/css"
+"fonts" = "qubrics_marz/app/fonts"
+"images" = "qubrics_marz/app/images"
+"js" = "qubrics_marz/app/js"
+"lib" = "qubrics_marz/app/lib"
+"templates" = "qubrics_marz/app/templates"
+"README.md" = "qubrics_marz/app/README_UPSTREAM.md"

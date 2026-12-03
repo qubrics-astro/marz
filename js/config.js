@@ -82,6 +82,8 @@ globalConfig.varianceHeight = 50;
 globalConfig.mergeZThreshold = 2e-4; // Redshift threshold above which flag a mismatch
 globalConfig.mergeZThresholdQuasar = 1.5e-3; // Redshift threshold above which flag a mismatch
 
+globalConfig.redshiftMax = 6.5; // Update this value to 6.5
+
 module.exports = function () {
     this.globalConfig = globalConfig;
 };

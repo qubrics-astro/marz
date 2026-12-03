@@ -207,7 +207,7 @@ angular.module('controllersZ', ['ui.router', 'ui.bootstrap', 'servicesZ'])
                 $scope.$apply(function() {
                     var z = parseFloat(global.ui.detailed.redshift);
                     if (z > global.ui.detailed.bounds.redshiftMin) {
-                      global.ui.detailed.redshift = (z - 0.0001).toFixed(5);
+                      global.ui.detailed.redshift = (z - 0.001).toFixed(5);
                     }
                 });
             }},
@@ -215,7 +215,7 @@ angular.module('controllersZ', ['ui.router', 'ui.bootstrap', 'servicesZ'])
                 $scope.$apply(function() {
                     var z = parseFloat(global.ui.detailed.redshift);
                     if (z < global.ui.detailed.bounds.redshiftMax) {
-                        global.ui.detailed.redshift = (z + 0.0001).toFixed(5);
+                        global.ui.detailed.redshift = (z + 0.001).toFixed(5);
                     }
                 });
             }},

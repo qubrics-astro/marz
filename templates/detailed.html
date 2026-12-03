@@ -83,7 +83,7 @@
                     <div class="input-group input-group-sm" style="width:300px">
                         <span class="input-group-addon">Redshift</span>
                         <input type="text" id="redshiftInput" class="form-control" ng-change="changedRedshift()" ng-model="settings.redshift" style="color: red; font-weight: bold; font-size: 1.1em;">
-                        <span class="input-group-addon" style="width:150px"><input  type="range" min="{{settings.bounds.redshiftMin}}" max="{{settings.bounds.redshiftMax}}" step="0.0001" ng-change="changedRedshift()" ng-model="settings.redshift"></span>
+                        <span class="input-group-addon" style="width:150px"><input  type="range" min="{{settings.bounds.redshiftMin}}" max="6.5" step="0.0001" ng-change="changedRedshift()" ng-model="settings.redshift"></span>
                     </div>
                 </div>
                 <button class="form-group btn btn-primary btn-sm" style="display: inline-block;" ng-click="fit()" popover-placement="bottom" popover-trigger="mouseenter">Perform Fit</button>

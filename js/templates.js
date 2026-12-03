@@ -210,7 +210,7 @@ function TemplateManager(process, shiftToMatch) {
         start_lambda: 900,
         end_lambda: 5748,
         z_start: 0.2,
-        z_end: 5,
+        z_end: 6.5,
         log_linear: false,
         // features:       ['Lya','N5','Si4','C4','C3','Mg2','O2','Ne3','Hd','Hg','Hb','O3','O3d'],
         // featureWeights: [  30,   7,   10,  30,  30,  30,   6,   6,    5,   9,   25,   10,  20],
